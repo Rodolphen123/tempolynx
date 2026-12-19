@@ -1,0 +1,9 @@
+﻿test,sous_ensemble,calibration,n,biais_median_ms,mediane_abs_ms,moyenne_abs_ms,p90_ms,p95_ms,pct_5ms_ou_moins,pct_plus_de_10ms
+visuel,ensemble,brut,141,1.0,2.0,4.355,10.0,12.0,76.596,8.511
+visuel,ensemble,biais_injection,141,-3.958,4.083,5.017,8.0,9.083,64.539,2.837
+audit,ensemble,brut,48,1.0,2.0,7.5,24.1,39.8,77.083,16.667
+audit,ensemble,biais_injection,48,-4.146,5.062,9.158,24.917,34.815,47.917,16.667
+audit,clic,brut,12,2.5,8.5,19.417,52.7,60.85,50.0,50.0
+audit,clic,biais_injection,12,-2.625,9.167,19.472,47.704,55.85,25.0,50.0
+audit,entre,brut,36,1.0,1.5,3.528,7.0,10.0,86.111,5.556
+audit,entre,biais_injection,36,-4.25,4.979,5.72,7.521,9.25,55.556,5.556

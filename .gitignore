@@ -1,0 +1,9 @@
+*.wav
+*.mp3
+*.flac
+*.m4a
+__pycache__/
+.venv/
+build/
+build-*/
+*.user
